@@ -217,21 +217,6 @@
     }, 5200);
   }
 
-  /* ---------- Parallaxe souris sur le hero ---------- */
-  if (finePointer && !reduced) {
-    const hero = $('#hero');
-    const center = $('.hero__center');
-    const media = $('.hero__media');
-    const cx = gsap.quickTo(center, 'x', { duration: 1.2, ease: 'power3' });
-    const cy = gsap.quickTo(center, 'y', { duration: 1.2, ease: 'power3' });
-    const mx = gsap.quickTo(media, 'x', { duration: 1.6, ease: 'power3' });
-    const my = gsap.quickTo(media, 'y', { duration: 1.6, ease: 'power3' });
-    hero.addEventListener('mousemove', e => {
-      const nx = e.clientX / innerWidth - .5, ny = e.clientY / innerHeight - .5;
-      cx(nx * -14); cy(ny * -10); mx(nx * 26); my(ny * 18);
-    });
-  }
-
   /* ---------- Hero : sortie au défilement ---------- */
   if (!reduced) {
     gsap.to('.hero__center', {
@@ -427,29 +412,7 @@
     return () => trackEl.removeEventListener('scroll', onScroll);
   });
 
-  /* ---------- Rayons : image flottante ---------- */
-  const floatBox = $('.float-img');
-  if (floatBox && finePointer) {
-    const floatImg = floatBox.querySelector('img');
-    const fx = gsap.quickTo(floatBox, 'x', { duration: .7, ease: 'power3' });
-    const fy = gsap.quickTo(floatBox, 'y', { duration: .7, ease: 'power3' });
-    let lastX = 0;
-    window.addEventListener('mousemove', e => {
-      fx(e.clientX - 140); fy(e.clientY - 175);
-      const dx = e.clientX - lastX; lastX = e.clientX;
-      gsap.to(floatBox, { rotate: gsap.utils.clamp(-10, 10, dx * .6), duration: .6, ease: 'power3' });
-    });
-    $$('.rayon').forEach(r => {
-      r.addEventListener('mouseenter', () => {
-        if (!floatImg.src.endsWith(r.dataset.img)) {
-          floatImg.src = r.dataset.img;
-          gsap.fromTo(floatImg, { scale: 1.3 }, { scale: 1, duration: .8, ease: 'expo.out' });
-        }
-        gsap.to(floatBox, { opacity: 1, scale: 1, duration: .6, ease: 'expo.out' });
-      });
-    });
-    $('.rayons__list').addEventListener('mouseleave', () => gsap.to(floatBox, { opacity: 0, scale: .6, duration: .5, ease: 'expo.out' }));
-  }
+  /* ---------- Rayons : apparition ---------- */
   if (!reduced) {
     gsap.from('.rayon', {
       opacity: 0, y: 40, duration: 1, ease: 'power3.out', stagger: .08,
