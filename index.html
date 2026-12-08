@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boulangerie Le Hérisson — La Teste-de-Buch</title>
+  <meta name="description" content="Boulangerie artisanale au 4 avenue de Verdun à La Teste-de-Buch : pain au levain, viennoiseries 100 % maison, pâtisseries, snacking gourmand et salon de thé. Ouvert tous les jours de 7h à 19h30, sauf le mercredi.">
+  <meta name="theme-color" content="#F6F1E7">
+  <!-- Maquette : retirer cette ligne quand la boulangerie valide le site -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Boulangerie Le Hérisson — La Teste-de-Buch">
+  <meta property="og:description" content="Pain au levain, viennoiseries 100 % maison, pâtisseries, snacking et salon de thé, à deux pas du marché de La Teste.">
+  <meta property="og:image" content="images/croissants.jpg">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/logo/logo-icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/logo/logo-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&family=Manrope:wght@500;600;700&family=Satisfy&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Bakery",
+    "name": "Boulangerie Le Hérisson",
+    "image": "images/devanture.jpg",
+    "logo": "images/logo/logo-full.png",
+    "telephone": "+33 5 57 72 84 65",
+    "priceRange": "1–10 €",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "4 avenue de Verdun",
+      "addressLocality": "La Teste-de-Buch",
+      "postalCode": "33260",
+      "addressCountry": "FR"
+    },
+    "openingHours": "Mo,Tu,Th,Fr,Sa,Su 07:00-19:30",
+    "servesCuisine": "Boulangerie, pâtisserie, viennoiserie",
+    "aggregateRating": { "@type": "AggregateRating", "ratingValue": "4.8", "reviewCount": "49" },
+    "sameAs": ["https://www.instagram.com/boulangerieleherisson33/"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- Préchargement -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader__inner">
+    <img class="loader__brand" src="images/logo/logo-full.png" alt="">
+    <div class="loader__track">
+      <span class="loader__line"></span>
+      <img class="loader__hog" src="images/logo/logo-icon.png" alt="">
+    </div>
+    <div class="loader__meta">
+      <span>Le four chauffe…</span>
+      <span class="loader__count"><span id="loaderCount">0</span>%</span>
+    </div>
+  </div>
+</div>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"><em class="cursor__label">Voir</em></span></div>
+
+<!-- Navigation -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo" aria-label="Boulangerie Le Hérisson — accueil">
+    <span class="lockup lockup--dark"><img src="images/logo/logo-icon.png" alt="" class="lockup__icon"><img src="images/logo/logo-wordmark.png" alt="" class="lockup__word"></span>
+    <span class="lockup lockup--light"><img src="images/logo/logo-icon-light.png" alt="" class="lockup__icon"><img src="images/logo/logo-wordmark-light.png" alt="" class="lockup__word"></span>
+  </a>
+  <nav class="nav__links" aria-label="Navigation principale">
+    <a href="#maison" class="link-u">La maison</a>
+    <a href="#savoir-faire" class="link-u">Savoir-faire</a>
+    <a href="#creations" class="link-u">Nos créations</a>
+    <a href="#noel" class="link-u">En ce moment</a>
+    <a href="#infos" class="link-u">Infos</a>
+  </nav>
+  <div class="nav__right">
+    <span class="status" data-status><i></i><b>Ouvert</b></span>
+    <a href="#infos" class="btn btn--ghost btn--sm magnetic"><span>Nous trouver</span></a>
+    <button class="burger" id="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav class="menu__links">
+    <a href="#maison"><small>01</small>La maison</a>
+    <a href="#herisson"><small>02</small>Pourquoi le Hérisson</a>
+    <a href="#savoir-faire"><small>03</small>Savoir-faire</a>
+    <a href="#creations"><small>04</small>Nos créations</a>
+    <a href="#noel"><small>05</small>En ce moment</a>
+    <a href="#infos"><small>06</small>Infos pratiques</a>
+  </nav>
+  <div class="menu__foot">
+    <p>4 avenue de Verdun<br>33260 La Teste-de-Buch</p>
+    <p>Tous les jours 07h00 – 19h30<br>Fermé le mercredi</p>
+    <p><a href="tel:+33557728465">05 57 72 84 65</a></p>
+  </div>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero is-dark" id="hero">
+    <div class="hero__media" aria-hidden="true">
+      <div class="hero__slide is-active"><img src="images/croissants.jpg" alt=""></div>
+      <div class="hero__slide"><img src="images/pain-chataigne.jpg" alt=""></div>
+      <div class="hero__slide"><img src="images/chocolat-viennois.jpg" alt=""></div>
+      <div class="hero__slide"><img src="images/flans.jpg" alt=""></div>
+    </div>
+    <div class="hero__veil" aria-hidden="true"></div>
+
+    <div class="hero__meta">
+      <span class="caption" data-hero-fade>Boulangerie artisanale · La Teste-de-Buch</span>
+      <span class="caption" data-hero-fade>Maison fondée en 2019</span>
+    </div>
+
+    <div class="hero__center">
+      <h1 class="hero__logo">
+        <span class="hero__logo-mask"><img class="hero__logo-in" src="images/logo/logo-full-light.png" alt="Boulangerie Le Hérisson"></span>
+      </h1>
+      <p class="hero__title display">
+        <span class="line"><span>Pain au levain,</span></span>
+        <span class="line"><span><em>viennoiseries</em></span></span>
+        <span class="line"><span>&amp; pâtisseries</span></span>
+      </p>
+      <p class="hero__sub" data-hero-fade>Faits maison, chaque jour, à deux pas du marché.</p>
+      <div class="hero__ctas" data-hero-fade>
+        <a href="#creations" class="btn btn--ghost btn--light magnetic"><span>Découvrir nos créations</span></a>
+        <a href="#infos" class="link-u link-u--light">Nous trouver →</a>
+      </div>
+    </div>
+
+    <div class="hero__bottom">
+      <span class="caption" data-hero-fade><span class="status status--inline" data-status><i></i><b>Ouvert</b></span> · 07h00 – 19h30</span>
+      <div class="badge" data-hero-fade aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="badge__text">
+          <defs><path id="circlePath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>
+          <text><textPath href="#circlePath">Fait maison · Pur beurre · Levain naturel · </textPath></text>
+        </svg>
+        <img class="badge__hog" src="images/logo/logo-icon-light.png" alt="">
+      </div>
+      <a href="#maison" class="scroll-hint caption" data-hero-fade>Défiler <span></span></a>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-label="Pain au levain, viennoiseries 100 % maison, pâtisseries, snacking gourmand, salon de thé, coffee shop">
+    <div class="marquee__track" aria-hidden="true">
+      <div class="marquee__group">
+        <span>Pain au levain</span><img src="images/logo/logo-icon.png" alt="">
+        <span><em>Viennoiseries 100 % maison</em></span><img src="images/logo/logo-icon.png" alt="">
+        <span>Pâtisseries</span><img src="images/logo/logo-icon.png" alt="">
+        <span><em>Snacking gourmand</em></span><img src="images/logo/logo-icon.png" alt="">
+        <span>Salon de thé</span><img src="images/logo/logo-icon.png" alt="">
+        <span><em>Coffee shop</em></span><img src="images/logo/logo-icon.png" alt="">
+      </div>
+      <div class="marquee__group">
+        <span>Pain au levain</span><img src="images/logo/logo-icon.png" alt="">
+        <span><em>Viennoiseries 100 % maison</em></span><img src="images/logo/logo-icon.png" alt="">
+        <span>Pâtisseries</span><img src="images/logo/logo-icon.png" alt="">
+        <span><em>Snacking gourmand</em></span><img src="images/logo/logo-icon.png" alt="">
+        <span>Salon de thé</span><img src="images/logo/logo-icon.png" alt="">
+        <span><em>Coffee shop</em></span><img src="images/logo/logo-icon.png" alt="">
+      </div>
+    </div>
+  </div>
+
+  <!-- 01 LA MAISON -->
+  <section class="section maison" id="maison">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caption" data-reveal>(01) — La maison</span>
+        <span class="caption" data-reveal>À La Teste depuis août 2026</span>
+      </div>
+      <p class="manifesto" data-words>
+        Au cœur de La Teste-de-Buch, nous travaillons de nuit pour que le pain soit chaud au lever du jour. Levain, patience et beurre&nbsp;: <em>respecter la pâte et le vivant</em>, c'est notre maître mot.
+      </p>
+
+      <div class="maison__grid">
+        <figure class="img-reveal maison__img" data-cursor="Voir">
+          <img src="images/devanture.jpg" alt="La devanture de la Boulangerie Le Hérisson, avenue de Verdun, avec sa mascotte hérisson tenant une baguette" loading="lazy" data-parallax>
+        </figure>
+        <div class="maison__text">
+          <h2 class="h3 split-lines" data-lines>4 avenue<br>de Verdun</h2>
+          <p data-reveal>Après une première boulangerie dans les Yvelines, Camille et Allan Verlaine ont ouvert Le Hérisson à La Teste le 20&nbsp;août 2026, en plein centre-ville, à deux pas du marché.</p>
+          <p data-reveal>Pains 100&nbsp;% au levain, viennoiseries pur beurre faites maison, pâtisseries de saison, snacking gourmand et un salon de thé pour un café, un latte ou un matcha.</p>
+          <ul class="tags" data-reveal>
+            <li>Pâtisserie</li><li>Pain au levain</li><li>Snacking</li><li>Salon de thé</li>
+          </ul>
+          <a href="#infos" class="btn btn--ghost magnetic" data-reveal><span>Venir nous voir</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 POURQUOI LE HÉRISSON -->
+  <section class="section herisson" id="herisson">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caption" data-reveal>(02) — Notre nom</span>
+        <span class="caption" data-reveal>Le saviez-vous&nbsp;?</span>
+      </div>
+      <h2 class="display split-lines" data-lines>Pourquoi<br><em>le Hérisson&nbsp;?</em></h2>
+      <p class="lead" data-reveal>Ce nom n'a pas été choisi au hasard.</p>
+
+      <div class="reasons">
+        <article class="reason" data-reveal>
+          <span class="reason__num">I</span>
+          <svg class="reason__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6a18 18 0 1 0 12 30A16 16 0 0 1 30 6z" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="38" cy="10" r="1.2" fill="currentColor"/><circle cx="43" cy="18" r=".9" fill="currentColor"/></svg>
+          <h3>Un animal de nuit</h3>
+          <p>Le hérisson vit la nuit, comme le boulanger et le pâtissier qui façonnent pendant que la ville dort.</p>
+        </article>
+        <article class="reason" data-reveal>
+          <span class="reason__num">II</span>
+          <div class="swatches" aria-hidden="true">
+            <span style="--c:#F6F1E7">Mie</span>
+            <span style="--c:#D9C3A0">Blé</span>
+            <span style="--c:#A9713F">Croûte</span>
+            <span style="--c:#3A2A1F">Cacao</span>
+          </div>
+          <h3>Les couleurs du pain</h3>
+          <p>Beige et marron&nbsp;: la mie et la croûte. Notre hérisson porte les couleurs de ce que nous aimons le plus.</p>
+        </article>
+        <article class="reason" data-reveal>
+          <span class="reason__num">III</span>
+          <svg class="reason__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M10 38C10 20 22 9 40 8c0 18-11 30-30 30z" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M10 38 32 16" fill="none" stroke="currentColor" stroke-width="1.2"/></svg>
+          <h3>Proches de la nature</h3>
+          <p>Nous aimons la nature et les animaux&nbsp;: cet animal nous correspondait parfaitement.</p>
+        </article>
+      </div>
+
+      <div class="mascotte">
+        <figure class="img-reveal mascotte__img" data-cursor="Coucou">
+          <img src="images/mascotte.jpg" alt="La mascotte hérisson en béret, baguette sous le bras, devant la boutique" loading="lazy" data-parallax>
+        </figure>
+        <div class="mascotte__text">
+          <span class="caption" data-reveal>Notre mascotte</span>
+          <p class="display display--md split-lines" data-lines>Promis,<br>on ne <em>pique</em> pas&nbsp;!</p>
+          <p data-reveal>Béret sur la tête, baguette sous le bras&nbsp;: notre hérisson vous attend devant la boutique. Le nom et le logo&nbsp;? Une idée de papa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 SAVOIR-FAIRE -->
+  <section class="section savoir is-dark" id="savoir-faire">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caption" data-reveal>(03) — Savoir-faire</span>
+        <span class="caption" data-reveal>Fait ici, chaque nuit</span>
+      </div>
+      <h2 class="display split-lines" data-lines>Le temps,<br><em>ingrédient secret</em></h2>
+
+      <div class="steps">
+        <div class="steps__visual" aria-hidden="true">
+          <div class="steps__frame">
+            <div class="steps__panel is-active"><img src="images/pain-chataigne.jpg" alt="" loading="lazy"></div>
+            <div class="steps__panel steps__panel--type">
+              <svg viewBox="0 0 200 200" class="ring"><circle cx="100" cy="100" r="88"/><circle cx="100" cy="100" r="88" class="ring__fill"/></svg>
+              <span class="steps__big"><b data-count="48">48</b>h</span>
+              <span class="caption">minimum de fermentation</span>
+            </div>
+            <div class="steps__panel"><img src="images/croissants.jpg" alt="" loading="lazy"></div>
+            <div class="steps__panel"><img src="images/pains-four.jpg" alt="" loading="lazy"></div>
+          </div>
+          <div class="steps__dots"><i class="is-active"></i><i></i><i></i><i></i></div>
+        </div>
+
+        <ol class="steps__list">
+          <li class="step is-active">
+            <span class="step__num">01</span>
+            <h3>Le levain</h3>
+            <p>Un levain naturel pour une mie plus savoureuse, une meilleure conservation et une meilleure digestion. Comme notre pain à la châtaigne&nbsp;: du caractère, une note douce, une mie moelleuse.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">02</span>
+            <h3>48 à 72&nbsp;heures</h3>
+            <p>Nos pains au levain fermentent de 48 à 72&nbsp;heures avant cuisson. Le temps fait son œuvre&nbsp;: des arômes, une mie alvéolée, une croûte qui chante.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">03</span>
+            <h3>Le tourage</h3>
+            <p>Nos croissants sont faits à la main chaque jour, pur beurre. Ni trop gras, ni trop secs&nbsp;: une parenthèse croustillante et moelleuse.</p>
+          </li>
+          <li class="step">
+            <span class="step__num">04</span>
+            <h3>Le séchage</h3>
+            <p>Après cuisson, on ouvre les trappes du four et le pain attend sagement, bien au chaud. Une étape primordiale pour qu'il se conserve mieux.</p>
+          </li>
+        </ol>
+      </div>
+
+      <div class="stats">
+        <div class="stat" data-reveal><b><span data-count="2019">2019</span></b><span class="caption">Maison fondée</span></div>
+        <div class="stat" data-reveal><b><span data-count="72">72</span>h</b><span class="caption">Jusqu'à 72 h de fermentation</span></div>
+        <div class="stat" data-reveal><b><span data-count="100">100</span>%</b><span class="caption">Viennoiseries maison</span></div>
+        <div class="stat" data-reveal><b><span data-count="6">6</span>/7</b><span class="caption">Jours d'ouverture</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 NOS CRÉATIONS (défilement horizontal) -->
+  <section class="creations" id="creations">
+    <div class="creations__pin">
+      <div class="creations__head wrap">
+        <div>
+          <span class="caption">(04) — Nos créations</span>
+          <h2 class="display split-lines" data-lines>Du fournil<br><em>au comptoir</em></h2>
+        </div>
+        <p class="creations__intro">Du pain au salon de thé, tout est fait ici. Un aperçu de ce qui sort de nos fours, au fil des saisons.</p>
+      </div>
+      <div class="creations__track" id="track">
+        <article class="card" data-cursor="Miam">
+          <div class="card__img"><img src="images/pain-chataigne.jpg" alt="Pains à la châtaigne au levain sur une planche en bois" loading="lazy"></div>
+          <div class="card__meta"><span class="caption">01 — Pains</span><span class="tag">Levain</span></div>
+          <h3>Pain à la châtaigne</h3>
+          <p>Du caractère, une note douce et légèrement sucrée, 48&nbsp;h de fermentation.</p>
+        </article>
+        <article class="card" data-cursor="Miam">
+          <div class="card__img"><img src="images/croissants.jpg" alt="Croissants pur beurre coupés en deux montrant leur mie alvéolée" loading="lazy"></div>
+          <div class="card__meta"><span class="caption">02 — Viennoiseries</span><span class="tag">Pur beurre</span></div>
+          <h3>Croissant</h3>
+          <p>Façonné à la main chaque jour. Croustillant dehors, moelleux dedans.</p>
+        </article>
+        <article class="card" data-cursor="Miam">
+          <div class="card__img"><img src="images/flans.jpg" alt="Quatre parts de flan : coco, noisette, chocolat et pistache" loading="lazy"></div>
+          <div class="card__meta"><span class="caption">03 — Pâtisseries</span><span class="tag">5 parfums</span></div>
+          <h3>Les flans</h3>
+          <p>Vanille de Madagascar, coco, noisette, chocolat ou pistache&nbsp;: lequel vous fera craquer&nbsp;?</p>
+        </article>
+        <article class="card" data-cursor="Miam">
+          <div class="card__img"><img src="images/fondants.jpg" alt="Fondants au chocolat décorés de copeaux" loading="lazy"></div>
+          <div class="card__meta"><span class="caption">04 — Pâtisseries</span><span class="tag">Chocolat 70 %</span></div>
+          <h3>Fondant au chocolat</h3>
+          <p>Chocolat noir 70&nbsp;%, à partager (ou pas). Sur place ou à emporter.</p>
+        </article>
+        <article class="card" data-cursor="Miam">
+          <div class="card__img"><img src="images/pain-epices.jpg" alt="Pains d'épices emballés avec l'étiquette Le Hérisson" loading="lazy"></div>
+          <div class="card__meta"><span class="caption">05 — Gourmandises</span><span class="tag">Miel &amp; épices</span></div>
+          <h3>Pain d'épices</h3>
+          <p>Croustillant à l'extérieur, moelleux à l'intérieur, du bon miel et des épices.</p>
+        </article>
+        <article class="card" data-cursor="Miam">
+          <div class="card__img"><img src="images/snacking.jpg" alt="Sandwichs et brioches salées garnies du rayon snacking" loading="lazy"></div>
+          <div class="card__meta"><span class="caption">06 — Snacking</span><span class="tag">Veggie aussi</span></div>
+          <h3>Snacking gourmand</h3>
+          <p>Du gourmand, du moelleux, du croquant, du veggie&nbsp;: de quoi satisfaire tout le monde.</p>
+        </article>
+        <article class="card" data-cursor="Miam">
+          <div class="card__img"><img src="images/chocolat-viennois.jpg" alt="Chocolat viennois surmonté de chantilly devant un sapin de Noël" loading="lazy"></div>
+          <div class="card__meta"><span class="caption">07 — Salon de thé</span><span class="tag">Chantilly</span></div>
+          <h3>Chocolat viennois</h3>
+          <p>Onctueux et crémeux, à savourer près du sapin avec une part de marbré.</p>
+        </article>
+        <div class="card card--end">
+          <p class="display display--md">Et bien<br><em>plus encore</em></p>
+          <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="btn btn--ghost magnetic"><span>Voir sur Instagram</span></a>
+        </div>
+      </div>
+      <div class="creations__bar wrap" aria-hidden="true"><span class="caption">Faites défiler</span><div class="bar"><span id="trackBar"></span></div></div>
+    </div>
+  </section>
+
+  <!-- 05 LA BOUTIQUE : liste survolable -->
+  <section class="section rayons" id="rayons">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caption" data-reveal>(05) — En boutique</span>
+        <span class="caption" data-reveal>Tous les jours sauf le mercredi</span>
+      </div>
+      <ul class="rayons__list">
+        <li class="rayon" data-img="images/pain-chataigne.jpg">
+          <span class="rayon__num">01</span><h3>Pains au levain</h3><p>Tradition, petit épeautre, charbon végétal</p><span class="rayon__arrow">→</span>
+        </li>
+        <li class="rayon" data-img="images/croissants.jpg">
+          <span class="rayon__num">02</span><h3>Viennoiseries</h3><p>Pur beurre, faites maison, pain suisse</p><span class="rayon__arrow">→</span>
+        </li>
+        <li class="rayon" data-img="images/flans.jpg">
+          <span class="rayon__num">03</span><h3>Pâtisseries</h3><p>Flans, fondants, gâteaux de saison</p><span class="rayon__arrow">→</span>
+        </li>
+        <li class="rayon" data-img="images/snacking.jpg">
+          <span class="rayon__num">04</span><h3>Snacking</h3><p>Gourmand, croquant, veggie</p><span class="rayon__arrow">→</span>
+        </li>
+        <li class="rayon" data-img="images/chocolat-viennois.jpg">
+          <span class="rayon__num">05</span><h3>Salon de thé</h3><p>Cafés, lattes, matcha &amp; chocolats viennois</p><span class="rayon__arrow">→</span>
+        </li>
+      </ul>
+    </div>
+    <div class="float-img" aria-hidden="true"><img src="images/pain-chataigne.jpg" alt=""></div>
+  </section>
+
+  <!-- 06 EN CE MOMENT : NOËL -->
+  <section class="noel is-dark" id="noel">
+    <div class="noel__bg" aria-hidden="true"><img src="images/chocolat-viennois.jpg" alt="" loading="lazy"></div>
+    <canvas class="noel__snow" aria-hidden="true"></canvas>
+    <div class="wrap noel__inner">
+      <div class="sec-head">
+        <span class="caption" data-reveal>(06) — En ce moment</span>
+        <span class="caption" data-reveal>Nature, doré, doux</span>
+      </div>
+      <h2 class="display split-lines" data-lines>L'esprit<br>de <em>Noël</em></h2>
+      <p class="lead" data-reveal>L'esprit de Noël s'est emparé de la boutique. En attendant le grand jour, nos produits de fêtes s'invitent à votre table.</p>
+      <ul class="noel__list">
+        <li data-reveal><span>Panettone</span><i></i><em>Disponible</em></li>
+        <li data-reveal><span>Sapin en chocolat</span><i></i><em>Disponible</em></li>
+        <li data-reveal><span>Chocolat viennois</span><i></i><em>Disponible</em></li>
+        <li data-reveal><span>Mini bûchettes</span><i></i><em>Très bientôt</em></li>
+      </ul>
+      <div class="events">
+        <article class="event" data-reveal>
+          <span class="event__date"><b>11</b>déc.</span>
+          <div>
+            <span class="caption">Vendredi · 18h30</span>
+            <h3>Dégustation de pains de fête</h3>
+            <p>Avec les huîtres du Bellocq, à la boutique.</p>
+          </div>
+        </article>
+        <article class="event" data-reveal>
+          <span class="event__date"><b>Déc.</b>enfants</span>
+          <div>
+            <span class="caption">Tout le mois</span>
+            <h3>Ateliers pour les enfants</h3>
+            <p>Dates et inscriptions sur notre Instagram.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 AVIS -->
+  <section class="section avis" id="avis">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="caption" data-reveal>(07) — Ils en parlent</span>
+        <span class="caption" data-reveal>Avis Google</span>
+      </div>
+      <div class="avis__head">
+        <h2 class="display split-lines" data-lines>Vos mots<br><em>nous régalent</em></h2>
+        <div class="score" data-reveal>
+          <b><span data-score>4,8</span><small>/5</small></b>
+          <span class="stars stars--lg" aria-hidden="true">★★★★★</span>
+          <span class="caption">49 avis sur Google</span>
+        </div>
+      </div>
+      <div class="avis__grid">
+        <figure class="review" data-reveal>
+          <div class="review__top"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><span class="caption">Google</span></div>
+          <blockquote>« Très belle découverte&nbsp;! Une baguette tradi croustillante et légère comme on les aime, et des pâtisseries délicieuses. Le service est top&nbsp;! »</blockquote>
+          <figcaption><b>Alyzée R.</b><span>Visite en août</span></figcaption>
+        </figure>
+        <figure class="review" data-reveal>
+          <div class="review__top"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><span class="caption">Google</span></div>
+          <blockquote>« Un accueil chaleureux, une jolie vitrine et surtout de très bons produits faits maison. Mention spéciale pour le pain suisse et la tradition&nbsp;! »</blockquote>
+          <figcaption><b>Maryne L.</b><span>Visite en août</span></figcaption>
+        </figure>
+        <figure class="review" data-reveal>
+          <div class="review__top"><span class="stars" aria-label="5 étoiles sur 5">★★★★★</span><span class="caption">Google</span></div>
+          <blockquote>« Toujours un plaisir d'aller dans cette boulangerie car c'est beau à regarder. On prend toujours le petit épeautre qui est un délice. »</blockquote>
+          <figcaption><b>Maylis D.</b><span>Visite en novembre</span></figcaption>
+        </figure>
+      </div>
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=Boulangerie+Le+H%C3%A9risson+La+Teste-de-Buch" target="_blank" rel="noopener" class="btn btn--ghost magnetic avis__cta" data-reveal><span>Voir tous les avis</span></a>
+    </div>
+  </section>
+
+  <!-- 08 INSTAGRAM -->
+  <section class="section insta" id="instagram">
+    <div class="wrap">
+      <div class="insta__head">
+        <div>
+          <span class="caption" data-reveal>(08) — Suivez-nous</span>
+          <h2 class="h2 split-lines" data-lines><a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener">@boulangerie<br><em>leherisson33</em></a></h2>
+        </div>
+        <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="btn btn--ghost magnetic" data-reveal><span>Nous suivre</span></a>
+      </div>
+      <div class="insta__grid">
+        <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="insta__item" data-cursor="Instagram"><img src="images/croissants.jpg" alt="Croissants pur beurre" loading="lazy"></a>
+        <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="insta__item" data-cursor="Instagram"><img src="images/mascotte.jpg" alt="La mascotte devant la boutique décorée pour Noël" loading="lazy"></a>
+        <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="insta__item" data-cursor="Instagram"><img src="images/flans.jpg" alt="Flans aux quatre parfums" loading="lazy"></a>
+        <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="insta__item" data-cursor="Instagram"><img src="images/pains-four.jpg" alt="Gâteaux qui sortent du four" loading="lazy"></a>
+        <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="insta__item" data-cursor="Instagram"><img src="images/snacking.jpg" alt="Le rayon snacking" loading="lazy"></a>
+        <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="insta__item" data-cursor="Instagram"><img src="images/pain-epices.jpg" alt="Pains d'épices maison" loading="lazy"></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 09 INFOS PRATIQUES -->
+  <section class="section infos" id="infos">
+    <div class="wrap infos__grid">
+      <div class="infos__text">
+        <span class="caption" data-reveal>(09) — Infos pratiques</span>
+        <h2 class="display split-lines" data-lines>Venez<br><em>nous voir</em></h2>
+        <span class="status status--big" data-status data-reveal><i></i><b>Ouvert</b><small></small></span>
+
+        <div class="infos__block" data-reveal>
+          <span class="caption">Adresse</span>
+          <p class="infos__addr">4 avenue de Verdun<br>33260 La Teste-de-Buch</p>
+          <p class="muted">Centre-ville, à deux pas du marché.</p>
+        </div>
+
+        <div class="infos__block" data-reveal>
+          <span class="caption">Téléphone</span>
+          <p class="infos__addr"><a href="tel:+33557728465" class="tel">05 57 72 84 65</a></p>
+        </div>
+
+        <div class="infos__block" data-reveal>
+          <span class="caption">Horaires</span>
+          <ul class="hours" id="hours">
+            <li data-day="1"><span>Lundi</span><i></i><b>07h00 – 19h30</b></li>
+            <li data-day="2"><span>Mardi</span><i></i><b>07h00 – 19h30</b></li>
+            <li data-day="3" class="is-closed"><span>Mercredi</span><i></i><b>Fermé</b></li>
+            <li data-day="4"><span>Jeudi</span><i></i><b>07h00 – 19h30</b></li>
+            <li data-day="5"><span>Vendredi</span><i></i><b>07h00 – 19h30</b></li>
+            <li data-day="6"><span>Samedi</span><i></i><b>07h00 – 19h30</b></li>
+            <li data-day="0"><span>Dimanche</span><i></i><b>07h00 – 19h30</b></li>
+          </ul>
+        </div>
+
+        <div class="infos__ctas" data-reveal>
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Boulangerie+Le+H%C3%A9risson+4+avenue+de+Verdun+33260+La+Teste-de-Buch" target="_blank" rel="noopener" class="btn btn--ghost magnetic"><span>Itinéraire</span></a>
+          <a href="tel:+33557728465" class="btn btn--ghost magnetic"><span>Appeler</span></a>
+          <a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="link-u">Instagram →</a>
+        </div>
+      </div>
+      <div class="infos__map img-reveal">
+        <iframe title="Plan d'accès : 4 avenue de Verdun, La Teste-de-Buch" src="https://www.google.com/maps?q=Boulangerie+Le+H%C3%A9risson,+4+avenue+de+Verdun,+33260+La+Teste-de-Buch&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div class="infos__pin" aria-hidden="true"><img src="images/logo/logo-icon-light.png" alt=""></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer is-dark">
+  <div class="wrap">
+    <div class="footer__top">
+      <p class="footer__claim display display--md split-lines" data-lines>Le pain chaud<br><em>au lever du jour</em></p>
+      <div class="stamp" aria-hidden="true">
+        <svg viewBox="0 0 200 200" class="stamp__text">
+          <defs><path id="stampPath" d="M100,100 m-80,0 a80,80 0 1,1 160,0 a80,80 0 1,1 -160,0"/></defs>
+          <text><textPath href="#stampPath">Boulangerie · Le Hérisson · La Teste-de-Buch · </textPath></text>
+        </svg>
+        <img class="stamp__hog" src="images/logo/logo-icon-light.png" alt="">
+      </div>
+    </div>
+    <div class="footer__cols">
+      <div><span class="caption">Adresse</span><p>4 avenue de Verdun<br>33260 La Teste-de-Buch<br><a href="tel:+33557728465" class="link-u link-u--light">05 57 72 84 65</a></p></div>
+      <div><span class="caption">Horaires</span><p>Tous les jours 07h00 – 19h30<br>Fermé le mercredi</p></div>
+      <div><span class="caption">Suivre</span><p><a href="https://www.instagram.com/boulangerieleherisson33/" target="_blank" rel="noopener" class="link-u link-u--light">Instagram</a></p></div>
+      <div><span class="caption">Naviguer</span><p><a href="#maison" class="link-u link-u--light">La maison</a><br><a href="#creations" class="link-u link-u--light">Nos créations</a><br><a href="#infos" class="link-u link-u--light">Infos</a></p></div>
+    </div>
+  </div>
+  <div class="footer__logo" aria-hidden="true"><img src="images/logo/logo-full-light.png" alt=""></div>
+  <div class="wrap footer__bottom">
+    <span class="caption">© <span id="year">2026</span> Boulangerie Le Hérisson</span>
+    <a href="#top" class="caption link-u link-u--light">Retour en haut ↑</a>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
